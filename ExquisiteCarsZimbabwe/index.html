@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exquisite Cars Zimbabwe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <nav class="main-nav container" id="mainNav">
+        <a href="#hero" class="brand-mark">ExquisiteCarsZimbabwe</a>
+        <ul class="nav-links">
+          <li><a href="#vehicleRange">Vehicles</a></li>
+          <li><a href="#bookViewing">Book a Viewing</a></li>
+          <li><a href="#customInquiry">Custom Inquiry</a></li>
+          <li><a href="#contactSection">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container reveal-on-scroll">
+          <p class="hero-kicker">Luxury Automotive Experience</p>
+          <h1>Exquisite Cars Zimbabwe</h1>
+          <p class="hero-subtitle">Placeholder headline for premium vehicles and bespoke service.</p>
+          <a href="#vehicleRange" class="btn-primary">Explore Collection</a>
+        </div>
+      </section>
+
+      <section class="vehicle-range-section section-padding" id="vehicleRange">
+        <div class="container">
+          <header class="section-header reveal-on-scroll">
+            <p class="section-tag">Vehicle Range</p>
+            <h2>Signature Collection Preview</h2>
+          </header>
+          <div class="vehicle-grid">
+            <article class="vehicle-tile reveal-on-scroll">Vehicle Tile 01</article>
+            <article class="vehicle-tile reveal-on-scroll">Vehicle Tile 02</article>
+            <article class="vehicle-tile reveal-on-scroll">Vehicle Tile 03</article>
+            <article class="vehicle-tile reveal-on-scroll">Vehicle Tile 04</article>
+          </div>
+        </div>
+      </section>
+
+      <section class="book-viewing-section section-padding" id="bookViewing">
+        <div class="container viewing-layout reveal-on-scroll">
+          <div>
+            <p class="section-tag">Private Appointment</p>
+            <h2>Book a Viewing</h2>
+            <p>Placeholder copy for personalized showroom booking experience.</p>
+          </div>
+          <a href="#" class="btn-primary">Reserve Your Slot</a>
+        </div>
+      </section>
+
+      <section class="custom-inquiry-section section-padding" id="customInquiry">
+        <div class="container">
+          <header class="section-header reveal-on-scroll">
+            <p class="section-tag">Bespoke Service</p>
+            <h2>Custom Car Inquiry</h2>
+            <p>Placeholder details for tailored sourcing and customization requests.</p>
+          </header>
+          <form class="inquiry-form reveal-on-scroll" aria-label="Custom car inquiry placeholder form">
+            <div class="form-row">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" type="text" placeholder="Placeholder" />
+            </div>
+            <div class="form-row">
+              <label for="emailAddress">Email Address</label>
+              <input id="emailAddress" type="email" placeholder="Placeholder" />
+            </div>
+            <div class="form-row">
+              <label for="vehiclePreference">Vehicle Preference</label>
+              <input id="vehiclePreference" type="text" placeholder="Placeholder" />
+            </div>
+            <div class="form-row">
+              <label for="inquiryDetails">Inquiry Details</label>
+              <textarea id="inquiryDetails" rows="4" placeholder="Placeholder"></textarea>
+            </div>
+            <button type="button" class="btn-primary">Submit Placeholder</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="contact-section section-padding" id="contactSection">
+        <div class="container contact-layout reveal-on-scroll">
+          <div>
+            <p class="section-tag">Get in Touch</p>
+            <h2>Contact Us</h2>
+            <p>Placeholder location, concierge hotline, and premium support details.</p>
+          </div>
+          <div class="contact-card">
+            <p>Placeholder Address</p>
+            <p>Placeholder Phone</p>
+            <p>Placeholder Email</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="currentYear"></span> Exquisite Cars Zimbabwe</p>
+        <p>Luxury. Precision. Distinction.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
